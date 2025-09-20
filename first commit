@@ -1,0 +1,23 @@
+[33mcommit 154c8e8b7ea426c565c40eada65740a3c652ab94[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Bhavikraj19 <TenuguBhavikraj@gmail.com>
+Date:   Sat Sep 20 12:59:21 2025 +0530
+
+    Added Login Module
+
+[33mcommit 0f54f3368cec0446a46d179f7979253bc24ddcd1[m
+Author: Bhavikraj19 <TenuguBhavikraj@gmail.com>
+Date:   Sat Sep 20 12:53:42 2025 +0530
+
+    Added AccountService.java file for handling bank account operations
+
+[33mcommit 8276929ffb3601a4798b1d2ba719d83bdb836ece[m[33m ([m[1;31morigin/main[m[33m)[m
+Author: haleema <cutebushra8@gmail.com>
+Date:   Fri Sep 19 15:42:10 2025 +0530
+
+    pom updated
+
+[33mcommit 888ad3dec0ef3c171a235e7861f194fcf093ed2e[m
+Author: haleema <cutebushra8@gmail.com>
+Date:   Thu Sep 18 21:32:19 2025 +0530
+
+    first commit
